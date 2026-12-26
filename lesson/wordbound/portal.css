@@ -1,0 +1,118 @@
+/* Leave the Wordbound game and its 44px controls intact under the signed-in bar.
+   Reserve room around the goal, the deck and the cast row on short windows. */
+@media (max-width:700px) and (max-height:740px) {
+  [data-dd365-bar] ~ [data-dd365-work] .mast .shell {min-height:44px}
+  [data-dd365-bar] ~ [data-dd365-work] #play {padding-top:1px;padding-bottom:max(3px,env(safe-area-inset-bottom))}
+  [data-dd365-bar] ~ [data-dd365-work] #play .goal { min-height:88px; padding-block:2px 4px }
+  [data-dd365-bar] ~ [data-dd365-work] #play .goal .enemy { --size:63px }
+  [data-dd365-bar] ~ [data-dd365-work] #play .tray {padding-block:4px;gap:3px}
+  [data-dd365-bar] ~ [data-dd365-work] #play .bottom {margin-top:4px}
+}
+@media (max-width:530px) and (max-height:635px) {
+  [data-dd365-bar] ~ [data-dd365-work] #play .goal { min-height:62px; padding-block:0 3px }
+  [data-dd365-bar] ~ [data-dd365-work] #play .goal .enemy { --size:45px }
+  [data-dd365-bar] ~ [data-dd365-work] #play .tools {margin-block:1px}
+  [data-dd365-bar] ~ [data-dd365-work] #play .tray {padding-block:2px;gap:2px}
+}
+@media (min-width:531px) and (max-height:525px) and (orientation:landscape) {
+  [data-dd365-bar] ~ [data-dd365-work] #play {padding-block:0;row-gap:1px}
+  [data-dd365-bar] ~ [data-dd365-work] #play .goal {min-height:44px;padding-block:0}
+  [data-dd365-bar] ~ [data-dd365-work] #play .goal .enemy {--size:37px}
+  [data-dd365-bar] ~ [data-dd365-work] #play .tray {padding-block:3px;gap:2px}
+  [data-dd365-bar] ~ [data-dd365-work] #play .bottom {margin:0}
+}
+@media (min-width:701px) and (max-width:959px) and (min-height:721px) {
+  [data-dd365-bar] ~ [data-dd365-work] #play {padding-top:4px}
+  [data-dd365-bar] ~ [data-dd365-work] #play .bottom {margin-top:6px}
+}
+
+/* Story mode is an English immersion activity. Keep the portal identity
+   visible without counting a duplicated second masthead in tiny windows. */
+[data-dd365-bar] [data-story-title] {display:none}
+.storyMode [data-dd365-bar] [data-story-title] {display:inline}
+.storyMode [data-dd365-bar] [data-local-title] {display:none}
+@media (max-width:530px) and (max-height:835px),
+       (min-width:531px) and (max-height:510px) and (orientation:landscape) {
+  body.storyMode:has([data-dd365-bar]) { --dd365-inset:0px }
+  .storyMode [data-dd365-bar] {
+    position:absolute;top:0;left:max(6px,env(safe-area-inset-left));width:76px;height:44px;
+    padding:0;display:block;border:0;background:transparent;z-index:6;
+  }
+  .storyMode [data-dd365-bar] a {
+    padding-bottom:14px; min-height:44px; white-space:nowrap;
+    display:flex;align-items:center;gap:4px;overflow:hidden;font-size:13px
+  }
+  .storyMode [data-dd365-bar] [data-dd365-name] {display:none}
+  .storyMode [data-dd365-user] {
+    display:block;position:absolute;left:0;top:26px;max-width:100%;overflow:hidden;
+    white-space:nowrap;text-overflow:ellipsis;pointer-events:none;font-size:10px;
+  }
+  .storyMode [data-dd365-bar] ~ [data-dd365-work] .mast .shell {
+    min-height:44px;padding-left:calc(85px + env(safe-area-inset-left));gap:0;
+  }
+}
+@media (max-width:530px) and (max-height:835px) {
+  .storyMode [data-dd365-bar] ~ [data-dd365-work] .mast .brand {
+    min-width:44px;width:44px;min-height:44px;gap:0;padding:0;position:relative;
+  }
+  .storyMode [data-dd365-bar] ~ [data-dd365-work] .mast .brand .logo {display:inline-flex}
+  .storyMode [data-dd365-bar] ~ [data-dd365-work] .brand span:not(.logo) {
+    position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;
+  }
+  .storyMode [data-dd365-bar] ~ [data-dd365-work] .mast nav {flex-shrink:0;gap:0}
+}
+@media (max-width:359px) {
+  [data-dd365-bar] ~ [data-dd365-work] .mast .shell {gap:0}
+  [data-dd365-bar] ~ [data-dd365-work] .mast .brand {flex-shrink:1;min-width:0}
+  [data-dd365-bar] ~ [data-dd365-work] .mast nav {gap:0}
+  .storyMode [data-dd365-bar] ~ [data-dd365-work] .mast .shell {padding-left:78px}
+  .storyMode [data-dd365-bar] {width:70px}
+}
+
+/* Fit the controls to the actual masthead as the WebKit viewport changes.
+   Collapse the mark before shrinking any of the 44px navigation controls. */
+@media (max-width:530px) {
+  body:not(.storyMode) [data-dd365-work] .mast .brand {
+    container: wb-mark / inline-size;
+    flex: 0 1 156px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  body:not(.storyMode) [data-dd365-work] .mast nav {flex-shrink:0}
+  body:not(.storyMode) [data-dd365-work] .mast nav #sound {display:flex}
+}
+@container wb-mark (min-width:123px) and (max-width:151px) {
+  .mast .brand .logo {display:none}
+}
+@container wb-mark (max-width:122.99px) {
+  .mast .brand .logo {display:inline-flex}
+  .mast .brand span:not(.logo) {
+    position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;
+  }
+}
+
+/* Keep the source link on the illustrated page, with enough room for a tap. */
+body footer[data-dd365-source] {
+  color:var(--muted);
+  background:transparent;
+  font:13px/1.4 var(--ui);
+  padding:4px 12px max(8px,env(safe-area-inset-bottom));
+}
+footer[data-dd365-source] a {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:0 14px;
+  border-radius:14px;
+  background:#05101cbd;
+  text-underline-offset:4px;
+  text-decoration-color:#bfd1dc80;
+}
+footer[data-dd365-source] a:is(:hover,:focus-visible) {
+  color:var(--gold);
+  text-decoration-color:currentColor;
+}
+footer[data-dd365-source] a:focus-visible {
+  outline:2px solid var(--gold);
+  outline-offset:1px;
+}

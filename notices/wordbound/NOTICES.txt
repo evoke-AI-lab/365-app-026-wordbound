@@ -1,0 +1,27 @@
+Wordbound | DD365 English classroom edition, 2.4.0
+
+This package contains a new classroom implementation. Its original software,
+Star Valley story, exercises, teaching notes and accompanying materials use
+the DD365 MIT licence in LICENSE. Keep that notice in copies and substantial portions.
+
+All 36 art files were generated for this project with OpenAI ImageGen.
+They include seven chapter scenes, eight sentence picture sheets,
+twenty word-card sheets and a background.
+The contributors make these illustrations available for use and adaptation
+under the same terms to the extent they hold rights in them.
+See art/README.md, art/STORY-PROMPTS.md, art/LINE-PROMPTS.md and
+art/WORD-PROMPTS.md in the source package.
+Sounds are synthesized locally.
+The font families are provided by the viewing device.
+
+The separate Wordbound Story and Arena game, its source export, commercial
+artwork, voice recordings, music, cloud services, account data and production
+infrastructure are not part of this package. This release grants no additional
+rights in those items or in brand marks. No audiovisual material from the
+production game is required to rebuild or use this edition.
+
+Only the developer's browser checks and print tool use playwright-core
+1.58.2 (Apache-2.0, Microsoft). npm installs this optional development tool
+separately. Its source and browser binaries are not shipped in the game or
+archives. The game and its normal offline build have no third-party runtime
+dependencies.

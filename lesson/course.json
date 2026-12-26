@@ -1,0 +1,15 @@
+{
+  "views": [
+    {
+      "key": "main",
+      "entry": "room/main-boot.mjs",
+      "className": "",
+      "markup": "<header class=\"mast\"><div class=\"shell\">\n  <button class=\"brand\" data-do=\"home\" title=\"Open chapters\"><span class=\"logo\" data-icon=\"crest\"></span><span>Wordbound<small>DD365 ✦ Star Valley</small></span></button>\n  <nav aria-label=\"Game menu\">\n    <button class=\"nav arenaNav\" data-do=\"duel\"><span data-icon=\"swords\"></span>Duel</button>\n    <button class=\"nav\" data-do=\"levels\"><span data-icon=\"grid\"></span>Map</button>\n    <button class=\"nav\" data-do=\"history\"><span data-icon=\"pages\"></span>Book</button>\n    <button class=\"nav\" data-do=\"teacher\"><span data-icon=\"book\"></span>Teach</button>\n    <button id=\"sound\" class=\"nav round\" aria-label=\"Sound\" aria-pressed=\"false\" data-do=\"sound\"></button>\n  </nav>\n</div></header>\n<main id=\"play\" class=\"shell\" hidden>\n  <section id=\"goal\" class=\"goal\" aria-labelledby=\"task\"></section>\n  <section id=\"tray\" aria-label=\"組句區\" class=\"tray\"></section>\n  <div class=\"tools\">\n    <div><button class=\"plain\" id=\"meanings\" data-do=\"gloss\"><span data-icon=\"book\"></span>詞義</button>\n    <button class=\"plain\" data-do=\"hint\"><span data-icon=\"bulb\"></span>提示</button></div>\n    <span class=\"separator\"><b>✦</b></span>\n    <div><button class=\"plain\" data-do=\"undo\" id=\"undo\"><span data-icon=\"undo\"></span>上一步</button>\n    <button class=\"plain\" data-do=\"clear\" id=\"clear\"><span data-icon=\"refresh\"></span>重排</button></div>\n  </div>\n  <section class=\"hand\" aria-label=\"手牌\" id=\"hand\"></section>\n  <div class=\"bottom\">\n    <div class=\"meter\" id=\"meter\"></div>\n    <button id=\"cast\" data-do=\"cast\" class=\"primary\"><span data-icon=\"swords\"></span>發動攻擊</button>\n    <button class=\"helpLink\" data-do=\"rules\"><span data-icon=\"info\"></span><span>玩法</span></button>\n  </div>\n</main>\n<section id=\"book\" role=\"main\" hidden aria-label=\"Star Valley story challenge\"></section>\n<div aria-live=\"polite\" class=\"sr\" id=\"live\"></div>\n<div id=\"fx\" inert aria-hidden=\"true\"></div>\n<dialog id=\"panel\" aria-labelledby=\"dialogTitle\"></dialog>",
+      "styles": [
+        "wordbound/activity.css",
+        "wordbound/portal.css",
+        "room/host.css"
+      ]
+    }
+  ]
+}
