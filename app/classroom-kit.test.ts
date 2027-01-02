@@ -101,3 +101,9 @@ for (const view of course.views) {
     expect(batch.list.every((row) => row.join() === answers.join())).toBe(true)
   })
 }
+
+it('marks the English story independently of the portal language', () => {
+  const book = readFileSync('lesson/wordbound/src/book.mjs', 'utf8')
+  expect(book).not.toMatch(/document\.documentElement\.lang\s*=/)
+  expect(book).toContain("root.closest('[data-dd365-work]').lang = s ? 'en' : 'zh-HK'")
+})

@@ -116,7 +116,7 @@ export function createStoryBook({
     document.body.classList.toggle('storyDuel', !!duelState)
     root.hidden = !s
     el('play').hidden = !!s
-    document.documentElement.lang = s ? 'en' : 'zh-Hant-HK'
+    // The story changes language inside the activity. The portal keeps its own locale.
     root.closest('[data-dd365-work]').lang = s ? 'en' : 'zh-HK'
     const homeLink = document.querySelector('[data-home-label]')
     if (homeLink) homeLink.setAttribute('aria-label', s ? homeLink.dataset.storyLabel : homeLink.dataset.homeLabel)
