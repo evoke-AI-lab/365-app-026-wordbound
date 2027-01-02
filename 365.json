@@ -30,5 +30,43 @@
   "screenshots": [
     "https://raw.githubusercontent.com/evoke-AI-lab/365-app-026-wordbound/main/catalogue/preview.webp"
   ],
-  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-026-wordbound/main/catalogue/icon.png"
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-026-wordbound/main/catalogue/icon.png",
+  "guide": {
+    "search": {
+      "zh-HK": [
+        "英文造句",
+        "圖卡",
+        "主語",
+        "動詞",
+        "受詞",
+        "英文故事",
+        "圖畫書"
+      ],
+      "en": [
+        "English sentences",
+        "picture prompts",
+        "subject",
+        "verb",
+        "object",
+        "storytelling",
+        "picture book"
+      ]
+    },
+    "classroom": {
+      "zh-HK": "投影一幅故事圖，先請學生指出誰做動作、做了甚麼、動作影響誰。兩人一組排好字牌，讀出英文句子，請另一組只聽句子就指出圖中相應的角色。\n\n試用另一個句式描述同一幅圖。選兩個版本放進圖畫書，請讀者判斷意思是否相同，並解釋哪個字或位置提供了線索。",
+      "en": "Show a story picture. Identify who acts, what happens and who is affected. Build an English sentence with cards. Another pair listens and points to the matching characters in the picture.\n\nTry a second sentence pattern for the same scene. Put both versions into the picture-book discussion. Ask which words or positions help a reader decide whether the meaning is unchanged."
+    },
+    "faq": [
+      {
+        "question": {
+          "zh-HK": "一個合理的句子未獲遊戲接受，應怎樣處理？",
+          "en": "What should we do if the game does not accept a plausible sentence?"
+        },
+        "answer": {
+          "zh-HK": "請學生保留句子和對應的圖，向教師解釋意思。教師可分別檢查語法、詞義和圖片是否吻合，再示範另一個表達方法。",
+          "en": "Keep the sentence with its picture and explain the intended meaning to the teacher. Review the grammar, word meanings and fit to the scene, then try another phrasing."
+        }
+      }
+    ]
+  }
 }
